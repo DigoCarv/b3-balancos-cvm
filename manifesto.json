@@ -1,0 +1,16 @@
+{
+ "formato": 1,
+ "versao": 1,
+ "geradoEm": "2026-12-14T00:12:45.000Z",
+ "conferidoEm": "2026-12-14T00:12:45.000Z",
+ "arquivo": "fundamentos-9190f25de1879d3e.json.gz",
+ "sha256": "9190f25de1879d3e0f7fa33c99b700e0d5e6692454048aeee3e6ab7985bb121e",
+ "tamanho": 2390195,
+ "tamanhoDescomprimido": 11333090,
+ "empresas": 363,
+ "ultimoFim": "2026-09-30",
+ "ultimaEntrega": "2026-12-11",
+ "fonte": "CVM - Dados Abertos (DFP e ITR)",
+ "indiceCvmDe": "2026-12-13",
+ "anteriores": []
+}
