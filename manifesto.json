@@ -1,19 +1,19 @@
 {
  "formato": 1,
  "versao": 2,
- "geradoEm": "2026-12-20T17:31:48.000Z",
- "conferidoEm": "2026-12-26T17:51:51.000Z",
- "arquivo": "fundamentos-34147816270b0990.json.gz",
- "sha256": "34147816270b09902744baa81c4cdf1e807554273f575d01916962d517147adf",
- "tamanho": 2419184,
- "tamanhoDescomprimido": 11409207,
+ "geradoEm": "2026-12-30T15:52:54.000Z",
+ "conferidoEm": "2026-12-30T15:52:54.000Z",
+ "arquivo": "fundamentos-c49538f22262cae3.json.gz",
+ "sha256": "c49538f22262cae36d895ba72d0eefe4bad98816bfeced2c498d2696ef45badd",
+ "tamanho": 2419279,
+ "tamanhoDescomprimido": 11409883,
  "empresas": 363,
  "ultimoFim": "2026-09-30",
- "ultimaEntrega": "2026-12-16",
+ "ultimaEntrega": "2026-12-23",
  "fonte": "CVM - Dados Abertos (DFP e ITR)",
- "indiceCvmDe": "2026-12-20",
+ "indiceCvmDe": "2026-12-27",
  "anteriores": [
-  "fundamentos-ffd1c9ff539e62fb.json.gz",
-  "fundamentos-9190f25de1879d3e.json.gz"
+  "fundamentos-34147816270b0990.json.gz",
+  "fundamentos-ffd1c9ff539e62fb.json.gz"
  ]
 }
