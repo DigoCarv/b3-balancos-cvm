@@ -1,18 +1,22 @@
 {
  "formato": 1,
- "execucaoEm": "2026-12-31T12:21:37Z",
- "resultado": "publicada",
- "motivos": [],
+ "execucaoEm": "2026-12-31T21:26:43Z",
+ "resultado": "falhou",
+ "motivos": [
+  "a etapa \"gerar a base de balanços\" quebrou antes da conferência"
+ ],
  "retidas": [],
- "indiceCvmDe": "2026-12-27",
- "manifestoConferidoEm": "2026-12-31T12:19:32.000Z",
+ "indiceCvmDe": null,
+ "manifestoConferidoEm": null,
  "fiis": {
-  "resultado": "publicada",
-  "motivos": [],
-  "indiceCvmDe": "2026-12-26",
-  "conferidoEm": "2026-12-31T12:21:36.000Z"
+  "resultado": "falhou",
+  "motivos": [
+   "a etapa \"gerar a base de balanços\" quebrou antes da conferência"
+  ],
+  "indiceCvmDe": null,
+  "conferidoEm": null
  },
  "ressalva": false,
  "retidasNovas": [],
- "execucao": 52962451320
+ "execucao": 53040879883
 }
