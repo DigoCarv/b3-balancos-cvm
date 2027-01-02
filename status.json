@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "execucaoEm": "2027-01-01T18:54:14Z",
+ "execucaoEm": "2027-01-02T00:47:05Z",
  "resultado": "falhou",
  "motivos": [
   "a etapa \"gerar a base de balanços\" quebrou antes da conferência"
@@ -18,5 +18,5 @@
  },
  "ressalva": false,
  "retidasNovas": [],
- "execucao": 53183694888
+ "execucao": 53224993276
 }
