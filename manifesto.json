@@ -1,35 +1,37 @@
 {
  "formato": 1,
  "versao": 2,
- "geradoEm": "2026-12-31T12:19:32.000Z",
- "conferidoEm": "2026-12-31T12:19:32.000Z",
- "arquivo": "fundamentos-02e4531631559b11.json.gz",
- "sha256": "02e4531631559b11b606ccf47fcab465494b429298e6fa6a18fc52276ed9d1c9",
- "tamanho": 2419365,
- "tamanhoDescomprimido": 11410498,
- "empresas": 363,
+ "geradoEm": "2027-01-02T03:56:51.000Z",
+ "conferidoEm": "2027-01-02T03:56:51.000Z",
+ "arquivo": "fundamentos-a11657be9506184e.json.gz",
+ "sha256": "a11657be9506184efaf9f0eb99302dbeccc19ce7c5d2f4bcecf3c9911eaf39ca",
+ "tamanho": 2297944,
+ "tamanhoDescomprimido": 10852426,
+ "empresas": 343,
  "ultimoFim": "2026-09-30",
  "ultimaEntrega": "2026-12-23",
  "fonte": "CVM - Dados Abertos (DFP e ITR)",
  "indiceCvmDe": "2026-12-27",
  "anteriores": [
-  "fundamentos-c49538f22262cae3.json.gz",
-  "fundamentos-34147816270b0990.json.gz"
+  "fundamentos-02e4531631559b11.json.gz",
+  "fundamentos-c49538f22262cae3.json.gz"
  ],
  "fiis": {
   "versao": 1,
-  "geradoEm": "2026-12-31T12:21:36.000Z",
-  "conferidoEm": "2026-12-31T12:21:36.000Z",
-  "arquivo": "fiis-e4210c8881c30f30.json.gz",
-  "sha256": "e4210c8881c30f302dfbb24e16264dbbf122c45bd06bd72582aab1f3ed74ba55",
-  "tamanho": 639564,
-  "tamanhoDescomprimido": 3127314,
+  "geradoEm": "2027-01-02T03:56:58.000Z",
+  "conferidoEm": "2027-01-02T03:56:58.000Z",
+  "arquivo": "fiis-17d55c327897f753.json.gz",
+  "sha256": "17d55c327897f75350625ef1f1a18dd952541a10288fd42fbaff18dc6fb2b779",
+  "tamanho": 639722,
+  "tamanhoDescomprimido": 3127673,
   "fundos": 377,
   "codigos": 381,
   "ultimoMensal": "2026-11-30",
   "ultimoTrimestral": "2026-09-30",
   "proventosEm": "2026-12-31",
   "indiceCvmDe": "2026-12-26",
-  "anteriores": []
+  "anteriores": [
+   "fiis-e4210c8881c30f30.json.gz"
+  ]
  }
 }

@@ -1,26 +1,211 @@
 {
  "formato": 1,
- "execucaoEm": "2027-01-02T02:09:52Z",
- "resultado": "reprovada",
- "motivos": [
-  "20 empresas sumiram (limite 5): BPAN4, CTNM3, CTSA3, CLSA3, DMFN3, ELMD3, GOLL54, GRAO3, JBSS3, MOAR3, NEOE3, NRTQ3, NTCO3, PTNT3, PETZ3, RPMG3, RDNI3, SGPS3, PORT3, ZAMP3"
- ],
+ "execucaoEm": "2027-01-02T03:56:58Z",
+ "resultado": "publicada",
+ "motivos": [],
  "retidas": [],
  "indiceCvmDe": "2026-12-27",
- "manifestoConferidoEm": "2026-12-31T12:19:32.000Z",
+ "manifestoConferidoEm": "2027-01-02T03:56:51.000Z",
  "fiis": {
-  "resultado": "falhou",
-  "motivos": [
-   "FIIs: geração dos FIIs falhou"
-  ],
-  "indiceCvmDe": null,
-  "conferidoEm": "2026-12-31T12:21:36.000Z"
+  "resultado": "publicada",
+  "motivos": [],
+  "indiceCvmDe": "2026-12-26",
+  "conferidoEm": "2027-01-02T03:56:58.000Z",
+  "reservaB3": {
+   "cadastroDe": "2026-12-31",
+   "proventosDe": "2026-12-31"
+  }
  },
  "ressalva": false,
  "retidasNovas": [],
- "execucao": 53233308087,
+ "execucao": 53244438845,
  "listaEmissores": {
   "de": "2026-12-31",
   "emissores": 373
- }
+ },
+ "saidas": [
+  {
+   "cnpj": "59.285.411/0001-13",
+   "ticker": "BPAN4",
+   "tickers": [
+    "BPAN4"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "22.677.520/0001-76",
+   "ticker": "CTNM3",
+   "tickers": [
+    "CTNM3",
+    "CTNM4"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "21.255.567/0001-89",
+   "ticker": "CTSA3",
+   "tickers": [
+    "CTSA3",
+    "CTSA4"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "03.802.115/0001-98",
+   "ticker": "CLSA3",
+   "tickers": [
+    "CLSA3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "91.669.747/0001-92",
+   "ticker": "DMFN3",
+   "tickers": [
+    "DMFN3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "09.347.516/0001-81",
+   "ticker": "ELMD3",
+   "tickers": [
+    "ELMD3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "06.164.253/0001-87",
+   "ticker": "GOLL54",
+   "tickers": [
+    "GOLL54"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "18.483.666/0001-03",
+   "ticker": "GRAO3",
+   "tickers": [
+    "GRAO3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "02.916.265/0001-60",
+   "ticker": "JBSS3",
+   "tickers": [
+    "JBSS3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "33.102.476/0001-92",
+   "ticker": "MOAR3",
+   "tickers": [
+    "MOAR3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "01.083.200/0001-18",
+   "ticker": "NEOE3",
+   "tickers": [
+    "NEOE3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "29.950.060/0001-57",
+   "ticker": "NRTQ3",
+   "tickers": [
+    "NRTQ3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "32.785.497/0001-97",
+   "ticker": "NTCO3",
+   "tickers": [
+    "NTCO3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "88.613.658/0001-10",
+   "ticker": "PTNT3",
+   "tickers": [
+    "PTNT3",
+    "PTNT4"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "18.328.118/0001-09",
+   "ticker": "PETZ3",
+   "tickers": [
+    "PETZ3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "33.412.081/0001-96",
+   "ticker": "RPMG3",
+   "tickers": [
+    "RPMG3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "67.010.660/0001-24",
+   "ticker": "RDNI3",
+   "tickers": [
+    "RDNI3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "07.718.269/0001-57",
+   "ticker": "SGPS3",
+   "tickers": [
+    "SGPS3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "33.130.691/0001-05",
+   "ticker": "PORT3",
+   "tickers": [
+    "PORT3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  },
+  {
+   "cnpj": "13.574.594/0001-96",
+   "ticker": "ZAMP3",
+   "tickers": [
+    "ZAMP3"
+   ],
+   "semNegocioDesde": "2026-10-01",
+   "ate": "2026-12-30"
+  }
+ ]
 }
