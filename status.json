@@ -1,22 +1,26 @@
 {
  "formato": 1,
- "execucaoEm": "2027-01-02T00:47:05Z",
- "resultado": "falhou",
+ "execucaoEm": "2027-01-02T02:09:52Z",
+ "resultado": "reprovada",
  "motivos": [
-  "a etapa \"gerar a base de balanços\" quebrou antes da conferência"
+  "20 empresas sumiram (limite 5): BPAN4, CTNM3, CTSA3, CLSA3, DMFN3, ELMD3, GOLL54, GRAO3, JBSS3, MOAR3, NEOE3, NRTQ3, NTCO3, PTNT3, PETZ3, RPMG3, RDNI3, SGPS3, PORT3, ZAMP3"
  ],
  "retidas": [],
- "indiceCvmDe": null,
- "manifestoConferidoEm": null,
+ "indiceCvmDe": "2026-12-27",
+ "manifestoConferidoEm": "2026-12-31T12:19:32.000Z",
  "fiis": {
   "resultado": "falhou",
   "motivos": [
-   "a etapa \"gerar a base de balanços\" quebrou antes da conferência"
+   "FIIs: geração dos FIIs falhou"
   ],
   "indiceCvmDe": null,
-  "conferidoEm": null
+  "conferidoEm": "2026-12-31T12:21:36.000Z"
  },
  "ressalva": false,
  "retidasNovas": [],
- "execucao": 53224993276
+ "execucao": 53233308087,
+ "listaEmissores": {
+  "de": "2026-12-31",
+  "emissores": 373
+ }
 }
